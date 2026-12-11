@@ -119,7 +119,7 @@ export const projects = [
       "BullMQ",
       "REST API",
     ],
-    image: siteImg("routiq.png"),
+    image: siteImg("routiq.webp"),
     href: "https://routiq-logistics-and-delivery.vercel.app/",
   },
   {
@@ -137,7 +137,7 @@ export const projects = [
       "shadcn/ui",
       "Zustand",
     ],
-    image: siteImg("atlas.png"),
+    image: siteImg("atlas.webp"),
     href: "https://atlas-team-management-web.vercel.app/",
   },
   {
@@ -159,7 +159,7 @@ export const projects = [
       "Vercel",
       "GitHub Actions",
     ],
-    image: siteImg("celer.png"),
+    image: siteImg("celer.webp"),
     href: "https://celer-news.vercel.app/",
   },
   {
@@ -178,7 +178,7 @@ export const projects = [
       "Monnify",
       "Uploadthing",
     ],
-    image: siteImg("mide-meal-place.png"),
+    image: siteImg("mide-meal-place.webp"),
     href: "https://mide-meal-place.vercel.app/",
   },
   {
@@ -197,7 +197,7 @@ export const projects = [
       "Upstash Redis",
       "Recharts",
     ],
-    image: siteImg("quicklink.png"),
+    image: siteImg("quicklink.webp"),
     href: "https://quicklink-three.vercel.app/",
   },
   {
@@ -214,7 +214,7 @@ export const projects = [
       "Neon PostgreSQL",
       "Tailwind CSS",
     ],
-    image: siteImg("careslot.png"),
+    image: siteImg("careslot.webp"),
     href: "https://koya-careslot.vercel.app/",
   },
   {
@@ -232,7 +232,7 @@ export const projects = [
       "Better Auth",
       "Zod",
     ],
-    image: siteImg("metacare.png"),
+    image: siteImg("metacare.webp"),
     href: "https://metacare-s2c.vercel.app/",
   },
   {
@@ -249,7 +249,7 @@ export const projects = [
       "Upstash",
       "Vercel",
     ],
-    image: siteImg("secure-share.png"),
+    image: siteImg("secure-share.webp"),
     href: "https://securely-share-secrets.vercel.app/",
   },
   {
@@ -258,7 +258,7 @@ export const projects = [
     description:
       "A desktop application for splitting long videos into shorter clips. Supports cropping videos for social media formats and provides controls for starting, pausing, resuming, and stopping processing. Uses FFmpeg for video processing.",
     tags: ["Tauri", "React", "TypeScript", "Rust", "FFmpeg", "Vite"],
-    image: siteImg("video-split.png"),
+    image: siteImg("video-split.webp"),
     href: "https://github.com/SAM-BAMKOLE/video-split",
   },
 ];
