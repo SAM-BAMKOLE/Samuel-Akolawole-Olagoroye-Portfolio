@@ -6,6 +6,7 @@
 const img = (id: string, w = 1400) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
 const personalImg = (id: string, w = 1400) => `/${id}?w=${w}&q=80`;
+const siteImg = (id: string, w = 1400) => `/project-images/${id}?w=${w}&q=80`;
 
 export const profile = {
   name: "Samuel Olagoroye",
@@ -45,60 +46,220 @@ export const stats = [
   { value: 15, suffix: "k+", label: "Users on a platform I improved" },
 ];
 
+// export const projects = [
+//   {
+//     title: "Capital Consult HQ",
+//     kind: "Corporate website",
+//     description:
+//       "Conversion-focused website for a consulting firm, built from Figma with a CMS so the team can publish without a developer.",
+//     tags: ["Next.js", "Contentful", "Vercel"],
+//     image: img("photo-1454165804606-c3d57bc86b40"),
+//     href: "https://capitalconsulthq.com",
+//   },
+//   {
+//     title: "EvridayMoni",
+//     kind: "Fintech · UX + performance",
+//     description:
+//       "Redesigned the registration flow, lifting registration conversion from 32% to 55% and first-time completion from 30% to 68%.",
+//     tags: ["React", "NestJS", "PostgreSQL"],
+//     image: img("photo-1563013544-824ae1b704d3"),
+//     href: "#", // DUMMY: add link or case study
+//   },
+//   {
+//     title: "Routiq Logistics",
+//     kind: "Multi-tenant SaaS",
+//     description:
+//       "Logistics and delivery management with tenant isolation via PostgreSQL Row-Level Security, Redis caching and an event-driven backend.",
+//     tags: ["NestJS", "PostgreSQL RLS", "Redis"],
+//     image: img("photo-1586528116311-ad8dd3c8310d"),
+//     href: "https://github.com/SAMBAMKOLE/routiq-logistics-and-delivery",
+//   },
+//   {
+//     title: "Atlas Team Management",
+//     kind: "Project management SaaS",
+//     description:
+//       "Team and task management platform with role-based access control, transactional outbox and automated email workflows.",
+//     tags: ["NestJS", "React", "RBAC"],
+//     image: img("photo-1531403009284-440f080d1e12"),
+//     href: "https://github.com/SAM-BAMKOLE/atlas-team-management-web",
+//   },
+//   {
+//     title: "Quicklink",
+//     kind: "URL shortener + analytics",
+//     description:
+//       "Fast link shortener with click analytics, rate limiting and a clean dashboard.",
+//     tags: ["Next.js", "PostgreSQL", "Redis"],
+//     image: img("photo-1558494949-ef010cbdcc31"),
+//     href: "#", // DUMMY
+//   },
+//   {
+//     title: "Secure Secret Share",
+//     kind: "Developer tool",
+//     description:
+//       "Share environment variables and secrets with your team through one-time, expiring links.",
+//     tags: ["TypeScript", "Encryption", "Node.js"],
+//     image: img("photo-1563986768609-322da13575f3"),
+//     href: "#", // DUMMY
+//   },
+// ];
 export const projects = [
   {
-    title: "Capital Consult HQ",
-    kind: "Corporate website",
+    title: "Routiq",
+    kind: "Logistics and delivery management platform",
     description:
-      "Conversion-focused website for a consulting firm, built from Figma with a CMS so the team can publish without a developer.",
-    tags: ["Next.js", "Contentful", "Vercel"],
-    image: img("photo-1454165804606-c3d57bc86b40"),
-    href: "https://capitalconsulthq.com",
+      "A logistics management platform designed to coordinate delivery operations, manage routes, and support the workflows involved in moving packages from dispatch to delivery. Built with a separate frontend and API, with geospatial data handling and background job processing.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "Prisma",
+      "Neon PostgreSQL",
+      "PostGIS",
+      "Redis",
+      "BullMQ",
+      "REST API",
+    ],
+    image: siteImg("routiq.png"),
+    href: "https://routiq-logistics-and-delivery.vercel.app/",
   },
   {
-    title: "EvridayMoni",
-    kind: "Fintech · UX + performance",
+    title: "Atlas",
+    kind: "Team and project management platform",
     description:
-      "Redesigned the registration flow, lifting registration conversion from 32% to 55% and first-time completion from 30% to 68%.",
-    tags: ["React", "NestJS", "PostgreSQL"],
-    image: img("photo-1563013544-824ae1b704d3"),
-    href: "#", // DUMMY: add link or case study
+      "A team management platform for organizing projects, coordinating team activities, and tracking work. Built with a separate Next.js frontend and NestJS API, using a structured backend architecture and centralized state management.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "Prisma",
+      "Neon PostgreSQL",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Zustand",
+    ],
+    image: siteImg("atlas.png"),
+    href: "https://atlas-team-management-web.vercel.app/",
   },
   {
-    title: "Routiq Logistics",
-    kind: "Multi-tenant SaaS",
+    title: "Celer",
+    kind: "AI-powered news aggregation and summarization platform",
     description:
-      "Logistics and delivery management with tenant isolation via PostgreSQL Row-Level Security, Redis caching and an event-driven backend.",
-    tags: ["NestJS", "PostgreSQL RLS", "Redis"],
-    image: img("photo-1586528116311-ad8dd3c8310d"),
-    href: "https://github.com/SAMBAMKOLE/routiq-logistics-and-delivery",
+      "A fast, mobile-first news platform built for busy professionals. Aggregates articles from RSS feeds, sitemaps, Hacker News, and external APIs, intelligently groups related articles into stories, and generates AI-written summaries for quick news consumption. Features a scheduled background ingestion pipeline and a responsive Astro frontend.",
+    tags: [
+      "Astro 7",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Drizzle ORM",
+      "Neon PostgreSQL",
+      "Zod",
+      "Vitest",
+      "Turborepo",
+      "pnpm",
+      "Vercel",
+      "GitHub Actions",
+    ],
+    image: siteImg("celer.png"),
+    href: "https://celer-news.vercel.app/",
   },
   {
-    title: "Atlas Team Management",
-    kind: "Project management SaaS",
+    title: "Mide's Meal Place",
+    kind: "Restaurant ordering and delivery platform",
     description:
-      "Team and task management platform with role-based access control, transactional outbox and automated email workflows.",
-    tags: ["NestJS", "React", "RBAC"],
-    image: img("photo-1531403009284-440f080d1e12"),
-    href: "https://github.com/SAM-BAMKOLE/atlas-team-management-web",
+      "A restaurant ordering platform that allows customers to explore meals and place orders online. Includes user authentication, payment integration, and image uploads, backed by a PostgreSQL database.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Prisma",
+      "Neon PostgreSQL",
+      "Better Auth",
+      "Monnify",
+      "Uploadthing",
+    ],
+    image: siteImg("mide-meal-place.png"),
+    href: "https://mide-meal-place.vercel.app/",
   },
   {
     title: "Quicklink",
-    kind: "URL shortener + analytics",
+    kind: "URL shortening and analytics platform",
     description:
-      "Fast link shortener with click analytics, rate limiting and a clean dashboard.",
-    tags: ["Next.js", "PostgreSQL", "Redis"],
-    image: img("photo-1558494949-ef010cbdcc31"),
-    href: "#", // DUMMY
+      "A URL shortening platform that makes it easy to create and manage short links. Includes authentication, link analytics, and Redis-backed functionality for handling frequently accessed data.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Drizzle ORM",
+      "Neon PostgreSQL",
+      "Better Auth",
+      "Upstash Redis",
+      "Recharts",
+    ],
+    image: siteImg("quicklink.png"),
+    href: "https://quicklink-three.vercel.app/",
   },
   {
-    title: "Secure Secret Share",
-    kind: "Developer tool",
+    title: "CareSlot",
+    kind: "Clinic appointment booking platform",
     description:
-      "Share environment variables and secrets with your team through one-time, expiring links.",
-    tags: ["TypeScript", "Encryption", "Node.js"],
-    image: img("photo-1563986768609-322da13575f3"),
-    href: "#", // DUMMY
+      "A clinic appointment booking platform designed to simplify the process of scheduling appointments. Combines an Astro frontend with React components and an Express API, backed by a PostgreSQL database.",
+    tags: [
+      "Astro",
+      "React",
+      "TypeScript",
+      "Express.js",
+      "Prisma",
+      "Neon PostgreSQL",
+      "Tailwind CSS",
+    ],
+    image: siteImg("careslot.png"),
+    href: "https://koya-careslot.vercel.app/",
+  },
+  {
+    title: "Metacare",
+    kind: "Healthcare care-coordination platform",
+    description:
+      "A healthcare-focused platform built to support care coordination and provide an organized experience for users. Uses a modern Next.js stack with authentication, schema validation, and a PostgreSQL database.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Drizzle ORM",
+      "Neon PostgreSQL",
+      "Better Auth",
+      "Zod",
+    ],
+    image: siteImg("metacare.png"),
+    href: "https://metacare-s2c.vercel.app/",
+  },
+  {
+    title: "Securely Share Secrets",
+    kind: "Secure secret-sharing application",
+    description:
+      "A web application for sharing sensitive information through secure, time-limited links. Uses browser cryptography and a lightweight backend to help protect shared secrets, with Redis-backed storage.",
+    tags: [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Web Crypto API",
+      "Redis",
+      "Upstash",
+      "Vercel",
+    ],
+    image: siteImg("secure-share.png"),
+    href: "https://securely-share-secrets.vercel.app/",
+  },
+  {
+    title: "Video Split",
+    kind: "Desktop video processing application",
+    description:
+      "A desktop application for splitting long videos into shorter clips. Supports cropping videos for social media formats and provides controls for starting, pausing, resuming, and stopping processing. Uses FFmpeg for video processing.",
+    tags: ["Tauri", "React", "TypeScript", "Rust", "FFmpeg", "Vite"],
+    image: siteImg("video-split.png"),
+    href: "https://github.com/SAM-BAMKOLE/video-split",
   },
 ];
 
